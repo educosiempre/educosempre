@@ -90,8 +90,7 @@ npx http-server
 
 ## 📄 Licença
 
-Este projeto é propriedade de Educosiempre. Todos os direitos reservados @iamastermodels
-
+Este projeto é propriedade de Educosiempre. Todos os direitos reservados @eothiagosena
 ## 👤 Autor
 
 **Professora Roxana**
